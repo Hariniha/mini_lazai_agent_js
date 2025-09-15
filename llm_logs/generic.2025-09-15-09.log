@@ -1,0 +1,85 @@
+  2025-09-15T09:21:02.367768Z  INFO alith_interface::requests::completion::request: 
+CompletionRequest:
+  total_prompt_tokens: 12
+  messages:
+
+[1mUser[0m:
+"What is LazAI?"
+
+  stop_sequences: []
+  grammar_string: None
+  config: 
+    model_ctx_size: 8192
+    inference_ctx_size: 4096
+    requested_response_tokens: Some(4076)
+    actual_request_tokens: Some(4076)
+    frequency_penalty: None
+    presence_penalty: 0.0
+    temperature: 1.0
+    top_p: None
+    retry_after_fail_n_times: 3
+    increase_limit_on_fail: false
+    cache_prompt: false
+  tools: []
+    at crates\interface\src\requests\completion\request.rs:93
+
+  2025-09-15T09:21:02.892766Z  WARN alith_interface::requests::completion::request: e: ClientError(ApiError(ApiError { message: "The model `llama3-70b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.", type: Some("invalid_request_error"), param: None, code: Some("model_decommissioned") }))
+    at crates\interface\src\requests\completion\request.rs:96
+
+  2025-09-15T09:21:44.311369Z  INFO alith_interface::requests::completion::request: 
+CompletionRequest:
+  total_prompt_tokens: 12
+  messages:
+
+[1mUser[0m:
+"What is LazAI?"
+
+  stop_sequences: []
+  grammar_string: None
+  config: 
+    model_ctx_size: 8192
+    inference_ctx_size: 4096
+    requested_response_tokens: Some(4076)
+    actual_request_tokens: Some(4076)
+    frequency_penalty: None
+    presence_penalty: 0.0
+    temperature: 1.0
+    top_p: None
+    retry_after_fail_n_times: 3
+    increase_limit_on_fail: false
+    cache_prompt: false
+  tools: []
+    at crates\interface\src\requests\completion\request.rs:93
+
+  2025-09-15T09:21:46.713482Z  INFO alith_interface::requests::completion::request: 
+CompletionResponse:
+    content: "**LazAI** isn’t a widely known or established AI product or framework in the public domain as of my knowledge cutoff in\u{202f}2024. The name could refer to any of the following, depending on the context in which you encountered it:\n\n| Possible Meaning | Description | How to Verify |\n|------------------|-------------|---------------|\n| **A proprietary AI platform or startup** | Many new companies choose short, catchy names like “LazAI” for their machine‑learning services, chat‑bot platforms, or computer‑vision tools. | Look for a company website, press releases, LinkedIn pages, or a GitHub organization using that name. |\n| **An internal project or code name** | Companies (including research labs) often give internal projects codenames that aren’t publicly documented. | If you heard it inside a workplace or research group, ask the project lead or check internal documentation. |\n| **A hobbyist or open‑source library** | A developer could have published a Python/Rust/JavaScript library called “lazai” on PyPI, npm, or GitHub. | Search package registries (`pip search lazai`, `npm view lazai`, GitHub search) to see if any repos exist. |\n| **A typo or abbreviation** | It might be a misspelling of something like “Lazarus AI,” “Lazy AI,” or “LAZ AI” (e.g., an acronym for a specific research group). | Double‑check the source where you saw the term; context often clears this up. |\n| **A newly launched product after 2024** | If LazAI was announced or released after my training data (post‑2024), I simply won’t have details yet. | Check recent tech news sites (TechCrunch, VentureBeat), startup databases (Crunchbase), or the official press releases for the latest information. |\n\n---\n\n### What to Do Next\n\n1. **Search the Web** – A quick Google or DuckDuckGo query for “LazAI” will surface any official website, news article, or repository if it exists.\n2. **Check Developer Platforms** – Look on GitHub, GitLab, PyPI, npm, or Docker Hub for a project named “lazai.”\n3. **Ask the Source** – If you saw the term in a meeting, article, or conversation, ask the speaker or author for clarification; they’ll likely know whether it’s a product, a research demo, or something else.\n4. **Look for Contextual Clues** – Is it mentioned alongside terms like “chatbot,” “computer vision,” “edge AI,” or a particular programming language? Those clues can narrow down the domain.\n\n---\n\n### Quick “If It’s Real” Summary\n\nIf LazAI **does** exist as a product/service, you can typically expect one of these common focuses:\n\n| Focus Area | Typical Features |\n|------------|------------------|\n| **Chat‑bot / Conversational AI** | Pre‑trained language models, easy integration via APIs, UI builders for conversational flows. |\n| **Computer Vision** | Object detection, image classification, video analytics, often with edge‑device support. |\n| **AutoML / Model Building** | Drag‑and‑drop pipelines, automated hyper‑parameter tuning, deployment to cloud or on‑premises. |\n| **Data‑centric AI** | Tools for data labeling, cleaning, and augmentation, sometimes with a “lazy” (auto‑curate) approach. |\n\nIf you locate an official page, you’ll usually find a *“Features,” “Documentation,”* or *“Getting Started”* section that will give you the precise capabilities and pricing model.\n\n---\n\n#### TL;DR\n\n- **LazAI isn’t a well‑known AI product up to 2024.** It could be a new startup, an internal code name, an open‑source library, or simply a typo.\n- **Find out more** by searching the web, checking developer package registries, or asking the source where you heard the term.\n- **If it’s a post‑2024 launch**, the latest news sites or the company’s own communications will be your best source."
+    finish_reason: Eos
+    generation_settings: 
+    model: "openai/gpt-oss-120b"
+    frequency_penalty: None
+    presence_penalty: 0.0
+    temperature: 1.0
+    top_p: None
+    n_choices: 1
+    n_predict: Some(4076)
+    n_ctx: 4096
+    logit_bias: None
+    grammar: None
+    stop_sequences: []
+    timing_usage: 
+    total_time: 2.4023004s
+    prompt_processing_t: None
+    generation_t: None
+    prompt_tok_per_ms: None
+    prompt_tok_per_sec: None
+    generation_tok_per_ms: None
+    generation_tok_per_sec: None
+    token_usage: 
+    tokens_cached: None
+    prompt_tokens: 76
+    completion_tokens: 1018
+    total_tokens: 1094
+    token_calls: None
+    at crates\interface\src\requests\completion\request.rs:111
+
